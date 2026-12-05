@@ -60,7 +60,7 @@ def page(fname, title, desc, body, hero=''):
 <meta name="description" content="{e(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=IM+Fell+English+SC&family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -108,7 +108,7 @@ def write(fname, html):
 
 
 # ---------------- HOME ----------------
-hero = f"""<section class="hero" style="background-image:linear-gradient(rgba(35,14,10,.55),rgba(35,14,10,.7)),url({photo('hero-turkey')})">
+hero = f"""<section class="hero" style="background-image:linear-gradient(90deg,rgba(20,14,10,.82),rgba(20,14,10,.45)),url({photo('hero-turkey')})">
   <div class="poster">
     <p class="kicker">{e(S['kind'])} &middot; {e(S['city_line'])}</p>
     <h1>{e(S['hero_headline'])}</h1>
@@ -151,7 +151,7 @@ ways = f"""<div class="cards">
   <div class="card"><h3>Free local delivery</h3><p>{e(S['delivery_free'])} Corporate and gift orders delivered by our own fleet.</p></div>
 </div>"""
 home += sec(heading('However you like it', 'Ways to Get It') + ways +
-            '<p class="center"><a class="btn btn-outline-dark" href="shipping.html">Shipping details</a></p>', 'band-red')
+            '<p class="center"><a class="btn btn-outline-dark" href="shipping.html">Shipping details</a></p>', 'band-green')
 home += sec(heading('Come see us', 'Visit the Warehouse') + f"""<div class="visit-strip">
   <div><p><strong>{e(ADDR)}</strong><br>{e(CITYLINE)}</p><p><a href="tel:{TEL}">{e(PHONE)}</a></p></div>
   <div><ul class="hours dark">{HOURS}</ul></div>
