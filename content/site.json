@@ -1,0 +1,82 @@
+{
+  "name": "Applewood Farms",
+  "legal_name": "Applewood Farms International, Inc.",
+  "tagline": "Grown for the Finest Flavor",
+  "kind": "Poultry & Meats",
+  "city_line": "Schererville, Indiana",
+  "phone": "(219) 361-7333",
+  "email": "jqm@applewoodfarms.com",
+  "address": "2301 Cline Ave., Bay #4",
+  "city": "Schererville",
+  "state": "Indiana",
+  "state_abbr": "IN",
+  "zip": "46375",
+  "hours": [
+    {"days": "Monday – Friday", "time": "9:00 a.m. – 5:00 p.m."},
+    {"days": "Saturday", "time": "9:00 a.m. – 2:00 p.m."},
+    {"days": "Sunday", "time": "Closed"}
+  ],
+  "hours_notes": [
+    "Closed for lunch from 11:30 a.m. to 12:30 p.m.",
+    "Local pickup starts after 10 a.m.",
+    "Steak, chop and seafood pickup is Monday, Wednesday and Friday only."
+  ],
+  "announcement": "Construction at US 30 and Cline Ave. means extra travel time. See the Visit page for alternate routes.",
+  "store_url": "https://www.applewoodfarms.com/",
+  "facebook": "https://www.facebook.com/eatapplewoodfarms/",
+  "instagram": "https://www.instagram.com/applewoodfarms.inc/",
+  "blog": "http://blog.applewoodfarms.com/",
+  "hero_headline": "Grown for the Finest Flavor",
+  "hero_sub": "Turkeys, hams, steaks and poultry from a Northwest Indiana family, packed by hand and shipped coast to coast.",
+  "intro_title": "A family name on every package",
+  "intro": "Applewood Farms prides itself on the very best quality in food products, matched by excellent customer service. Our family has more than 75 years in the food service business, and every item we sell carries our personal guarantee.\n\nWhether you are ordering one ham for Sunday dinner or a gift for every customer you have, individual orders are always welcome.",
+  "owner_line": "J. Quinn Mulligan, third generation owner and operator",
+  "seals": [
+    {"top": "USDA", "mid": "Grade A", "bottom": "Federally inspected"},
+    {"top": "Hickory", "mid": "Smoked", "bottom": "Fully cooked hams"},
+    {"top": "Hand", "mid": "Packed", "bottom": "Every order"},
+    {"top": "Gourmet", "mid": "Fed", "bottom": "Seven natural ingredients"},
+    {"top": "Free", "mid": "Delivery", "bottom": "Lake County, Indiana"}
+  ],
+  "reasons_intro": "Why giving Applewood Farms turkeys and hams shows someone they are really special:",
+  "reasons": [
+    "Our turkeys are raised in the most modern controlled environment. Light, water, heat and air are all precisely controlled to ensure the highest quality.",
+    "Our turkeys are fed gourmet feed. No fewer than seven natural ingredients go into each and every feeding.",
+    "Our turkeys are all USDA Grade A, federally inspected. That is your guarantee of the highest quality your money can buy.",
+    "Our turkeys come in cryovac, freezer-ready packages at no additional cost to the customer.",
+    "Our turkeys are broad breasted, tender and juicy, and have a pop-up timer to ensure they are done to perfection.",
+    "Our hams are deep hickory smoked and fully cooked, with the old fashioned real ham taste.",
+    "Our hams come pre-packaged in a wide variety of sizes to fit every family's needs.",
+    "We would not put our name on a turkey or ham unless it met the most rigorous standards of perfection."
+  ],
+  "story_title": "Where it all started",
+  "story": "The Applewood name goes back to the East Chicago harbor, where Joe Mulligan ran Main Poultry, where it all started. Today the second and third generations carry it on from Schererville.\n\nThe pictures below come straight from the family album.",
+  "captions": {
+    "history-1a": "Joe Mulligan at Main Poultry, where it all started in the East Chicago harbor",
+    "history-1b": "Joe Mulligan holding an Applewood Farms chicken",
+    "history-2": "Main Poultry, East Chicago, Indiana harbor",
+    "history-3": "Main Poultry, another view",
+    "history-4": "Applewood Farms and Creme Valley in Hobart, Indiana, off Ridge Road",
+    "history-5": "The original Applewood turkey label, basted",
+    "history-6": "The Applewood fleet",
+    "history-7": "Bill Mulligan, second generation and Vice President of Applewood Farms"
+  },
+  "delivery_free": "Free local delivery in Lake County, Indiana.",
+  "delivery_intro": "Applewood Farms delivers coast to coast. We have our own delivery fleet and also use FedEx and PeriShip to deliver any quantity of gifts to your place of business or to your clients and associates. Delivery takes 1 to 3 business days. If you would rather pick up, visit us at our warehouse.",
+  "delivery_blocks": [
+    {"title": "Delivery hotspots", "text": "To protect the quality of your turkey and ham on arrival, we cannot ground-ship turkeys to areas that take three or more days to reach. In winter, three days should be fine. If you are more than three days away, choose at least two-day shipping. Not sure about your area? Email or call and we will tell you."},
+    {"title": "Shipping schedule", "text": "We do not ship on Thursdays or Fridays except for packages with a one-day delivery designation. We are not liable for delays due to seasonal backlog, and during holidays we may ship early to ensure delivery before your requested date. We recommend express shipping so your order arrives in the best condition."},
+    {"title": "Hand packed, tracked, and kept cold", "text": "We assemble every package by hand, using freezer bags, Styrofoam containers, reusable ice bricks and a labeled protective outer box. PeriShip watches each package around the clock and works to catch problems on the way to you. Perishable orders going west of Colorado are subject to express shipping costs; East Coast orders can usually go in two to three days."},
+    {"title": "Hawaii, Puerto Rico and Alaska", "text": "If you have clients, employees or loved ones in Hawaii or Puerto Rico, let us send them a basket, ham or turkey from you. We are experts at filling those orders."}
+  ],
+  "gifts_intro": "Our corporate reward programs are custom designed to fit the needs of your business, municipality or fundraiser. Thank clients and employees with a gift of ham or turkey. We promise exceptional products regardless of quantity.",
+  "gifts_blocks": [
+    {"title": "Gift cards", "text": "Reward your employees with gift cards redeemable online. Tell us how many recipients you expect, and we will supply the same number of online redemption codes."},
+    {"title": "Gift boxed turkeys and hams", "text": "Look over our turkeys, hams and gift baskets, then contact us. We would like to meet with you to plan a unique and memorable gift program for your business."},
+    {"title": "Wholesale", "text": "Wholesale prices vary with the quantity purchased. Request a quote for hot dogs, hams and turkeys, or for steaks, chops and more, and your request goes straight to our sales department. Please include the city, state and zip of every ship-to address."}
+  ],
+  "routes": [
+    {"title": "Coming from the west on US 30", "steps": ["Turn right at Austin Avenue, heading south.", "Turn left at E 77th Place, heading east.", "At the roundabout, take the third exit onto Cline Avenue, bypassing the right turn on W 77th Avenue, heading north.", "Turn right at the Schere-Villa Square, just before Luke Oil and US 30, and follow it to the end. We are Bay #4."]},
+    {"title": "Coming from the east on US 30", "steps": ["Turn left at Burr Street, heading south.", "Turn right at E 85th Place, heading west.", "The road bends right. Follow Rohrman Road past the park to the traffic circle at E 77th Avenue, and exit onto Cline Avenue, heading north.", "Turn right at the Schere-Villa Square, just before Luke Oil and US 30, and follow it to the end. We are Bay #4."]}
+  ]
+}

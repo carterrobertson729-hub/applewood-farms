@@ -1,0 +1,549 @@
+{
+  "sections": [
+    {
+      "id": "turkeys",
+      "title": "Turkeys",
+      "kicker": "All-natural, Midwest grown",
+      "photo": "tile-turkeys",
+      "link": "fresh-turkey.asp",
+      "link_label": "Order turkeys",
+      "blurb": "Corn and soybean fed and finished, with no basting solutions or additives and up to 6% retained water. Fresh turkeys are pre-order for pickup or shipping in November; frozen are available from late October. Availability changes quickly, so check the shop.",
+      "items": [
+        {
+          "name": "Frozen turkey breast, foil wrapped",
+          "note": "All natural",
+          "options": [
+            {
+              "label": "4 – 6 lbs",
+              "price": "$25"
+            },
+            {
+              "label": "8 – 10 lbs",
+              "price": "$55"
+            },
+            {
+              "label": "10 – 12 lbs",
+              "price": "$65"
+            },
+            {
+              "label": "12 – 14 lbs",
+              "price": "$75"
+            }
+          ]
+        },
+        {
+          "name": "Whole frozen tom turkey",
+          "note": "Ship price / pickup price",
+          "options": [
+            {
+              "label": "16 – 18 lbs",
+              "price": "$85 / $77"
+            },
+            {
+              "label": "18 – 20 lbs",
+              "price": "$95 / $86"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hams",
+      "title": "Hams",
+      "kicker": "Deep hickory smoked and fully cooked",
+      "photo": "ham-glazed",
+      "link": "hams.asp",
+      "link_label": "Order hams",
+      "blurb": "All of our hams are allergen-free (none of the eight major allergens are used) and come with dry-glaze packets.",
+      "items": [
+        {
+          "name": "Fire-torched glazed spiral-sliced half",
+          "options": [
+            {
+              "label": "7 lbs",
+              "price": "$75"
+            },
+            {
+              "label": "9 lbs",
+              "price": "$90"
+            }
+          ]
+        },
+        {
+          "name": "Traditional style half spiral ham",
+          "options": [
+            {
+              "label": "7 lbs average",
+              "price": "$75"
+            },
+            {
+              "label": "9 lbs average",
+              "price": "$90"
+            }
+          ]
+        },
+        {
+          "name": "Pair of half spiral hams",
+          "note": "Total weight 18 – 20 lbs",
+          "options": [
+            {
+              "label": "Two glazed halves",
+              "price": "$160"
+            },
+            {
+              "label": "Two non-glazed halves",
+              "price": "$160"
+            }
+          ]
+        },
+        {
+          "name": "Old fashioned ham",
+          "photo": "ham-old-fashioned",
+          "options": [
+            {
+              "label": "Half",
+              "price": "$75"
+            },
+            {
+              "label": "Whole",
+              "price": "$120"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "poultry",
+      "title": "Poultry",
+      "kicker": "Fresh and frozen",
+      "photo": "tile-poultry",
+      "link": "poultry.asp",
+      "link_label": "Order poultry",
+      "blurb": "Ducks, geese, capons and chicken from small family farms.",
+      "items": [
+        {
+          "name": "Culver duck",
+          "note": "Whole duck, all natural",
+          "photo": "culver-duck",
+          "options": [
+            {
+              "label": "4 lbs average",
+              "price": "$20"
+            },
+            {
+              "label": "5 lbs average",
+              "price": "$23"
+            },
+            {
+              "label": "6 lbs average",
+              "price": "$25"
+            }
+          ]
+        },
+        {
+          "name": "Jurgielewicz duck",
+          "note": "Whole duck, all natural",
+          "photo": "jurgielewicz-duck",
+          "options": [
+            {
+              "label": "5.5 – 6 lbs average",
+              "price": "$25"
+            }
+          ]
+        },
+        {
+          "name": "Whetstone goose",
+          "note": "All natural, free-range young goose",
+          "photo": "goose",
+          "options": [
+            {
+              "label": "10 – 12 lbs",
+              "price": "$140"
+            }
+          ]
+        },
+        {
+          "name": "Minowa capon",
+          "note": "Vegetable diet, family farm raised, free-range",
+          "photo": "capon",
+          "options": [
+            {
+              "label": "8 – 10 lbs",
+              "price": "$65"
+            }
+          ]
+        },
+        {
+          "name": "Free-range chicken breast",
+          "note": "Antibiotic-free, air-cooled, frozen and bagged",
+          "photo": "chicken-breast",
+          "options": [
+            {
+              "label": "10 lbs",
+              "price": "$30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steaks",
+      "title": "Steaks, Chops & More",
+      "kicker": "Choice, Upper 2/3 Angus and Prime",
+      "photo": "tile-meats",
+      "link": "meat-poultry.asp",
+      "link_label": "Order steaks and chops",
+      "blurb": "We partner with Allen Brothers for prime and dry-aged beef, and offer Choice and Upper 2/3 Angus. Local pickup is Monday, Wednesday and Friday only; orders for Thursday or Friday pickup must be in by Monday morning. Call for bulk and corporate gift pricing.",
+      "items": [
+        {
+          "name": "Bone-in ribeye, French cut",
+          "note": "4 pack",
+          "photo": "bone-in-ribeye",
+          "options": [
+            {
+              "label": "12 oz Choice",
+              "price": "$115"
+            },
+            {
+              "label": "12 oz Prime",
+              "price": "$135"
+            },
+            {
+              "label": "16 oz Choice",
+              "price": "$155"
+            },
+            {
+              "label": "16 oz Prime",
+              "price": "$175"
+            }
+          ]
+        },
+        {
+          "name": "Boneless ribeye",
+          "note": "4 pack",
+          "photo": "ribeye",
+          "options": [
+            {
+              "label": "12 oz Upper 2/3",
+              "price": "$155"
+            },
+            {
+              "label": "16 oz Upper 2/3",
+              "price": "$175"
+            },
+            {
+              "label": "12 oz Prime",
+              "price": "$175"
+            },
+            {
+              "label": "16 oz Prime",
+              "price": "$195"
+            }
+          ]
+        },
+        {
+          "name": "New York strip, center cut",
+          "note": "4 pack",
+          "photo": "nystrip",
+          "options": [
+            {
+              "label": "12 oz Upper 2/3",
+              "price": "$115"
+            },
+            {
+              "label": "12 oz Prime",
+              "price": "$145"
+            },
+            {
+              "label": "16 oz Upper 2/3",
+              "price": "$155"
+            },
+            {
+              "label": "16 oz Prime",
+              "price": "$185"
+            }
+          ]
+        },
+        {
+          "name": "Boneless center cut filet",
+          "note": "4 pack",
+          "photo": "filet",
+          "options": [
+            {
+              "label": "8 oz Choice",
+              "price": "$135"
+            },
+            {
+              "label": "8 oz Prime",
+              "price": "$165"
+            }
+          ]
+        },
+        {
+          "name": "Porterhouse",
+          "note": "32 oz, 4 pack",
+          "photo": "porterhouse",
+          "options": [
+            {
+              "label": "Choice",
+              "price": "$195"
+            },
+            {
+              "label": "Prime",
+              "price": "$335"
+            }
+          ]
+        },
+        {
+          "name": "Prime dry-aged beef",
+          "note": "4 pack",
+          "options": [
+            {
+              "label": "Bone-in ribeye, 12 oz",
+              "price": "$155"
+            },
+            {
+              "label": "Bone-in ribeye, 16 oz",
+              "price": "$195"
+            },
+            {
+              "label": "New York strip, 12 oz",
+              "price": "$165"
+            },
+            {
+              "label": "New York strip, 16 oz",
+              "price": "$215"
+            },
+            {
+              "label": "Porterhouse, 24 oz",
+              "price": "$285"
+            },
+            {
+              "label": "Porterhouse, 32 oz",
+              "price": "$375"
+            }
+          ]
+        },
+        {
+          "name": "Frenched pork chop",
+          "note": "USDA No. 1, center cut loin, individually packed",
+          "photo": "pork-chop",
+          "options": [
+            {
+              "label": "8 oz, 10 pack",
+              "price": "$80"
+            },
+            {
+              "label": "16 oz, 5 pack",
+              "price": "$80"
+            }
+          ]
+        },
+        {
+          "name": "Frenched veal rib chop",
+          "photo": "veal-chop",
+          "options": [
+            {
+              "label": "8 oz, 4 pack",
+              "price": "$90"
+            },
+            {
+              "label": "16 oz, 4 pack",
+              "price": "$180"
+            }
+          ]
+        },
+        {
+          "name": "Lamb",
+          "options": [
+            {
+              "label": "Boneless leg, rolled and tied, 7.5 lbs",
+              "price": "$120"
+            },
+            {
+              "label": "Domestic grain-fed rack, 32 oz",
+              "price": "$75"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sausages",
+      "title": "Hot Dogs & Sausages",
+      "kicker": "By the case",
+      "photo": "hot-dogs",
+      "link": "hot-dogs-sausages.asp",
+      "link_label": "Order by the case",
+      "blurb": "Priced by the six-package case. The first price is shipped; the second is for pickup.",
+      "items": [
+        {
+          "name": "Natural casing hot dogs",
+          "note": "6 one-pound packages, 48 count",
+          "photo": "hot-dogs",
+          "options": [
+            {
+              "label": "Shipped / pickup",
+              "price": "$60 / $48"
+            }
+          ]
+        },
+        {
+          "name": "Skinless hot dogs",
+          "note": "6 one-pound packages, 24 count",
+          "photo": "skinless-hot-dogs",
+          "options": [
+            {
+              "label": "Shipped / pickup",
+              "price": "$60 / $48"
+            }
+          ]
+        },
+        {
+          "name": "Kielbasa",
+          "note": "6 packages of 14 oz",
+          "photo": "kielbasa",
+          "options": [
+            {
+              "label": "Shipped / pickup",
+              "price": "$60 / $48"
+            }
+          ]
+        },
+        {
+          "name": "Jalapeño cheddar smoked sausage",
+          "note": "6 packages of 14 oz",
+          "photo": "jalapeno-cheddar",
+          "options": [
+            {
+              "label": "Shipped / pickup",
+              "price": "$60 / $48"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seafood",
+      "title": "Seafood",
+      "kicker": "Bulk boxes, pre-order",
+      "photo": "",
+      "link": "seafood.asp",
+      "link_label": "Order seafood",
+      "blurb": "With The Chefs' Warehouse and Wabash Seafood Co. we offer restaurant-quality seafood by the box. Everything is pre-order and prepay for weekly pickup on Monday, Wednesday and Friday in Schererville. Crab legs need 24 hours' notice.",
+      "items": [
+        {
+          "name": "Beer-battered cod fillet",
+          "options": [
+            {
+              "label": "10 lb box",
+              "price": "$140"
+            },
+            {
+              "label": "5 lb box",
+              "price": "$70"
+            }
+          ]
+        },
+        {
+          "name": "Raw peeled, deveined shrimp, 16/20",
+          "options": [
+            {
+              "label": "10 lb bag",
+              "price": "$115"
+            },
+            {
+              "label": "2 lb bag",
+              "price": "$25"
+            }
+          ]
+        },
+        {
+          "name": "Calamari tubes and tentacles",
+          "options": [
+            {
+              "label": "10 lb bag",
+              "price": "$115"
+            },
+            {
+              "label": "2.5 lb bag",
+              "price": "$30"
+            }
+          ]
+        },
+        {
+          "name": "Crab cakes",
+          "options": [
+            {
+              "label": "2 oz, 24 count",
+              "price": "$120"
+            },
+            {
+              "label": "3.75 oz, 12 count",
+              "price": "$105"
+            }
+          ]
+        },
+        {
+          "name": "Canadian lobster tails",
+          "note": "10 lb box",
+          "options": [
+            {
+              "label": "4/5 size",
+              "price": "$350"
+            },
+            {
+              "label": "8/10 size",
+              "price": "$400"
+            }
+          ]
+        },
+        {
+          "name": "King crab legs",
+          "note": "Special order, 20 lb box",
+          "options": [
+            {
+              "label": "9 – 12 size",
+              "price": "$1,400"
+            },
+            {
+              "label": "6 – 9 size",
+              "price": "Market price"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smoked",
+      "title": "Smoked & Cured",
+      "kicker": "September to January",
+      "photo": "",
+      "link": "smoked-cured-meats.asp",
+      "link_label": "See smoked and cured",
+      "blurb": "Hand-cured and smoked Broadbent bacon in four flavors (hickory, applewood, maplewood and peppered), available from September to January or for special orders of $250 or more.",
+      "items": [
+        {
+          "name": "Broadbent country ham",
+          "note": "Aged 9 to 12 months",
+          "options": [
+            {
+              "label": "13 lbs",
+              "price": "$100"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grapes",
+      "title": "California Wine Grapes",
+      "kicker": "September and October",
+      "photo": "tile-grapes",
+      "link": "wine-grapes.asp",
+      "link_label": "See the grape lists",
+      "blurb": "Wine grapes and juice for home winemakers and commercial needs, including AVAs and premium varieties. Prices change each season with the crop. Breweries and wineries, please contact us directly for pricing.",
+      "items": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shipping &amp; Pickup | Applewood Farms</title>
+<meta name="description" content="Delivery, shipping and local pickup from Applewood Farms in Schererville, IN 46375.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=IM+Fell+English+SC&family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topstrip">Poultry &amp; Meats &middot; Schererville, Indiana &middot; Grown for the Finest Flavor</div>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="photos/logo.jpg" alt="Applewood Farms"></a>
+  <nav id="nav"><a href="index.html">Home</a><a href="shop.html">The Shop</a><a href="about.html">Our Story</a><a href="shipping.html" class="active">Shipping & Pickup</a><a href="gifts.html">Gifts & Wholesale</a><a href="visit.html">Visit</a></nav>
+  <a class="btn btn-small" href="https://www.applewoodfarms.com/" target="_blank" rel="noopener">Order Online</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+</header>
+<div class="announce"><span>&#9733;</span> Construction at US 30 and Cline Ave. means extra travel time. See the Visit page for alternate routes. <span>&#9733;</span></div>
+<main>
+
+<section class="section "><div class="wrap"><div class="head"><p class="kicker">Free local delivery in Lake County, Indiana.</p><h1>Shipping &amp; Pickup</h1><div class="orn" aria-hidden="true"><span></span><i>&#9733;</i><span></span></div></div><div class="two single big"><p>Applewood Farms delivers coast to coast. We have our own delivery fleet and also use FedEx and PeriShip to deliver any quantity of gifts to your place of business or to your clients and associates. Delivery takes 1 to 3 business days. If you would rather pick up, visit us at our warehouse.</p></div><p class="center"><img class="boxes" src="photos/shipping-boxes.jpg" alt="Applewood Farms shipping boxes"></p><div class="cards"><div class="card"><h3>Delivery hotspots</h3><p>To protect the quality of your turkey and ham on arrival, we cannot ground-ship turkeys to areas that take three or more days to reach. In winter, three days should be fine. If you are more than three days away, choose at least two-day shipping. Not sure about your area? Email or call and we will tell you.</p></div><div class="card"><h3>Shipping schedule</h3><p>We do not ship on Thursdays or Fridays except for packages with a one-day delivery designation. We are not liable for delays due to seasonal backlog, and during holidays we may ship early to ensure delivery before your requested date. We recommend express shipping so your order arrives in the best condition.</p></div><div class="card"><h3>Hand packed, tracked, and kept cold</h3><p>We assemble every package by hand, using freezer bags, Styrofoam containers, reusable ice bricks and a labeled protective outer box. PeriShip watches each package around the clock and works to catch problems on the way to you. Perishable orders going west of Colorado are subject to express shipping costs; East Coast orders can usually go in two to three days.</p></div><div class="card"><h3>Hawaii, Puerto Rico and Alaska</h3><p>If you have clients, employees or loved ones in Hawaii or Puerto Rico, let us send them a basket, ham or turkey from you. We are experts at filling those orders.</p></div></div><h2 class="sub2">Local pickup</h2><div class="two single"><p>Closed for lunch from 11:30 a.m. to 12:30 p.m.</p><p>Local pickup starts after 10 a.m.</p><p>Steak, chop and seafood pickup is Monday, Wednesday and Friday only.</p><p>Pickup address: <strong>2301 Cline Ave., Bay #4, Schererville, IN 46375</strong>.</p></div><p class="center"><a class="btn" href="https://www.applewoodfarms.com/" target="_blank" rel="noopener">Order online</a> <a class="btn btn-outline-dark" href="visit.html">Hours &amp; directions</a></p></div></section>
+</main>
+<footer class="site-footer">
+  <div class="foot-grid">
+    <div><img class="foot-logo" src="photos/logo.jpg" alt="Applewood Farms"><p class="tag">Grown for the Finest Flavor</p></div>
+    <div><h3>Visit</h3><p>2301 Cline Ave., Bay #4<br>Schererville, IN 46375</p><p><a href="tel:+12193617333">(219) 361-7333</a><br><a href="mailto:jqm@applewoodfarms.com">jqm@applewoodfarms.com</a></p></div>
+    <div><h3>Hours</h3><ul class="hours"><li><span>Monday – Friday</span><b>9:00 a.m. – 5:00 p.m.</b></li><li><span>Saturday</span><b>9:00 a.m. – 2:00 p.m.</b></li><li><span>Sunday</span><b>Closed</b></li></ul></div>
+    <div><h3>Follow</h3><p class="social"><a href="https://www.facebook.com/eatapplewoodfarms/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/applewoodfarms.inc/" target="_blank" rel="noopener">Instagram</a><a href="http://blog.applewoodfarms.com/" target="_blank" rel="noopener">Blog</a></p></div>
+  </div>
+  <p class="legal">&copy; <span id="y">2026</span> Applewood Farms International, Inc.. All rights reserved.</p>
+</footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var b=document.getElementById('menuBtn'),n=document.getElementById('nav');
+b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');});
+n.addEventListener('click',function(ev){if(ev.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});
+var lb=document.createElement('div');lb.className='lightbox';lb.innerHTML='<img alt="">';document.body.appendChild(lb);
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.zoom');if(a){ev.preventDefault();lb.firstChild.src=a.href;lb.classList.add('on');}else if(lb.classList.contains('on')){lb.classList.remove('on');}});
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape')lb.classList.remove('on');});
+</script>
+</body>
+</html>

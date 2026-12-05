@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gifts &amp; Wholesale | Applewood Farms</title>
+<meta name="description" content="Corporate gift programs and wholesale turkeys, hams and hot dogs from Applewood Farms.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=IM+Fell+English+SC&family=IM+Fell+English:ital@0;1&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topstrip">Poultry &amp; Meats &middot; Schererville, Indiana &middot; Grown for the Finest Flavor</div>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="photos/logo.jpg" alt="Applewood Farms"></a>
+  <nav id="nav"><a href="index.html">Home</a><a href="shop.html">The Shop</a><a href="about.html">Our Story</a><a href="shipping.html">Shipping & Pickup</a><a href="gifts.html" class="active">Gifts & Wholesale</a><a href="visit.html">Visit</a></nav>
+  <a class="btn btn-small" href="https://www.applewoodfarms.com/" target="_blank" rel="noopener">Order Online</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+</header>
+<div class="announce"><span>&#9733;</span> Construction at US 30 and Cline Ave. means extra travel time. See the Visit page for alternate routes. <span>&#9733;</span></div>
+<main>
+
+<section class="section "><div class="wrap"><div class="head"><p class="kicker">Corporate gifts, fundraisers &amp; more</p><h1>Gifts &amp; Wholesale</h1><div class="orn" aria-hidden="true"><span></span><i>&#9733;</i><span></span></div></div><div class="two single big"><p>Our corporate reward programs are custom designed to fit the needs of your business, municipality or fundraiser. Thank clients and employees with a gift of ham or turkey. We promise exceptional products regardless of quantity.</p></div><div class="cards"><div class="card"><h3>Gift cards</h3><p>Reward your employees with gift cards redeemable online. Tell us how many recipients you expect, and we will supply the same number of online redemption codes.</p></div><div class="card"><h3>Gift boxed turkeys and hams</h3><p>Look over our turkeys, hams and gift baskets, then contact us. We would like to meet with you to plan a unique and memorable gift program for your business.</p></div><div class="card"><h3>Wholesale</h3><p>Wholesale prices vary with the quantity purchased. Request a quote for hot dogs, hams and turkeys, or for steaks, chops and more, and your request goes straight to our sales department. Please include the city, state and zip of every ship-to address.</p></div></div><p class="center">To plan your gift program or ask for a wholesale quote, call <a href="tel:+12193617333">(219) 361-7333</a> or write <a href="mailto:jqm@applewoodfarms.com">jqm@applewoodfarms.com</a>.</p><p class="center"><a class="btn" href="https://www.applewoodfarms.com/gift.asp" target="_blank" rel="noopener">Gift options</a> <a class="btn btn-outline-dark" href="https://www.applewoodfarms.com/wholesale.asp" target="_blank" rel="noopener">Request a wholesale quote</a></p></div></section>
+</main>
+<footer class="site-footer">
+  <div class="foot-grid">
+    <div><img class="foot-logo" src="photos/logo.jpg" alt="Applewood Farms"><p class="tag">Grown for the Finest Flavor</p></div>
+    <div><h3>Visit</h3><p>2301 Cline Ave., Bay #4<br>Schererville, IN 46375</p><p><a href="tel:+12193617333">(219) 361-7333</a><br><a href="mailto:jqm@applewoodfarms.com">jqm@applewoodfarms.com</a></p></div>
+    <div><h3>Hours</h3><ul class="hours"><li><span>Monday – Friday</span><b>9:00 a.m. – 5:00 p.m.</b></li><li><span>Saturday</span><b>9:00 a.m. – 2:00 p.m.</b></li><li><span>Sunday</span><b>Closed</b></li></ul></div>
+    <div><h3>Follow</h3><p class="social"><a href="https://www.facebook.com/eatapplewoodfarms/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/applewoodfarms.inc/" target="_blank" rel="noopener">Instagram</a><a href="http://blog.applewoodfarms.com/" target="_blank" rel="noopener">Blog</a></p></div>
+  </div>
+  <p class="legal">&copy; <span id="y">2026</span> Applewood Farms International, Inc.. All rights reserved.</p>
+</footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var b=document.getElementById('menuBtn'),n=document.getElementById('nav');
+b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');});
+n.addEventListener('click',function(ev){if(ev.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});
+var lb=document.createElement('div');lb.className='lightbox';lb.innerHTML='<img alt="">';document.body.appendChild(lb);
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.zoom');if(a){ev.preventDefault();lb.firstChild.src=a.href;lb.classList.add('on');}else if(lb.classList.contains('on')){lb.classList.remove('on');}});
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape')lb.classList.remove('on');});
+</script>
+</body>
+</html>
