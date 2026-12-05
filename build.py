@@ -108,17 +108,19 @@ def write(fname, html):
 
 
 # ---------------- HOME ----------------
-hero = f"""<section class="hero" style="background-image:linear-gradient(90deg,rgba(20,14,10,.82),rgba(20,14,10,.45)),url({photo('hero-turkey')})">
+hero = f"""<section class="hero">
   <div class="poster">
     <p class="kicker">{e(S['kind'])} &middot; {e(S['city_line'])}</p>
     <h1>{e(S['hero_headline'])}</h1>
     {orn()}
     <p class="lead">{e(S['hero_sub'])}</p>
+    <p class="since">Family owned for more than 75 years &middot; Shipped coast to coast</p>
     <div class="actions">
-      <a class="btn" href="shop.html">Browse the Shop</a>
-      <a class="btn btn-outline" href="shipping.html">Shipping &amp; Pickup</a>
+      <a class="btn" href="shop.html">Shop Turkeys, Hams &amp; More</a>
+      <a class="btn btn-outline-dark" href="shipping.html">Shipping &amp; Pickup</a>
     </div>
   </div>
+  <div class="heropic" style="background-image:url({photo('hero-feast')})" role="img" aria-label="Roast turkey dinner"></div>
 </section>"""
 
 tiles = [('turkeys', 'tile-turkeys', 'Turkeys'), ('hams', 'tile-hams', 'Hams'), ('steaks', 'tile-meats', 'Craft Meats'),
@@ -140,11 +142,11 @@ hist = ''.join(
 
 home = sec(heading('Fresh from the farm', 'On the Shelves') + f'<div class="tiles">{tile_html}</div>'
            f'<p class="center"><a class="btn" href="shop.html">See everything in the shop</a></p>')
-home += sec(heading('Our promise', S['intro_title']) + f'<div class="two"><div>{paras(S["intro"])}<p class="sign">{e(S["owner_line"])}</p></div>'
-            f'<div class="seals">{seals}</div></div>', 'band-red')
 home += sec(heading('Since the harbor days', S['story_title']) + f'<div class="snaps">{hist}</div>'
             f'<div class="two single">{paras(S["story"].split(chr(10)*2)[0])}</div>'
             f'<p class="center"><a class="btn btn-outline-dark" href="about.html">Read our story</a></p>')
+home += sec(heading('Our promise', S['intro_title']) + f'<div class="two"><div>{paras(S["intro"])}<p class="sign">{e(S["owner_line"])}</p></div>'
+            f'<div class="seals">{seals}</div></div>', 'band-red')
 ways = f"""<div class="cards">
   <div class="card"><h3>Local pickup</h3><p>Pick up at our Schererville warehouse, Bay #4. Pickup begins after 10 a.m.; steaks, chops and seafood are ready Monday, Wednesday and Friday.</p></div>
   <div class="card"><h3>Shipped to your door</h3><p>Coast to coast in one to three business days, packed by hand with ice bricks and tracked every mile.</p></div>
